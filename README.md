@@ -27,6 +27,34 @@ I’m a developer with a strong academic and practical background in **Informati
 ---
 
 ## 👨‍💻 Recent Projects
+### 🎓 Marhaly - Grade Tracker & Study Planner for Students in Lebanon
+
+📌 Designed, built and deployed a full-stack platform that helps students from Grade 7 to university track their grades, see the score they need to reach a goal, and plan their study time.
+
+- Built **two academic modes**: school terms with coefficients, and university semesters with credits
+- Developed a **grade calculation engine** with custom grading groups, weighted averages and support for missing scores
+- Created **goals** and a **"What if I get..." simulator** that show the score needed on the next test
+- Designed **analytics, a test calendar, a Kanban study planner and in-app reminders**
+- Added an **installable app (PWA)** with an offline page, light and dark mode, and an animated logo
+- Implemented **privacy-first accounts**: no email needed, hashed recovery codes, sign-in limits, Excel export and account deletion
+- Built a **private help inbox**, where students write from inside the app and get their answer there
+- Covered the platform with **486 automated tests**
+- Deployed on **Render** with a Blueprint (web service, PostgreSQL and a nightly cleanup job)
+- **Live Demo:** [Marhaly](https://marhaly.onrender.com)
+
+🔧 Tech Stack:
+
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![PWA](https://img.shields.io/badge/PWA-5A0FC8?style=for-the-badge&logo=pwa&logoColor=white)
+![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=white)
+
+---
+
 ### 🛍️ Yousef للقطنيات - Bilingual Clothing Showcase & Reservation Platform
 
 📌 Designed, built and deployed a full-stack e-commerce showcase for a Lebanon-based clothing shop, letting customers browse men's, women's and kids' collections in English or Arabic and reserve items through WhatsApp, with a mobile-first admin panel for the shop staff.
